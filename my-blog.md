@@ -17,5 +17,5 @@ Therefore, I decided to write a blog to record the interesting developing proces
   <summary>week 1</summary>
  
   ## Start From Scratch
-  click [here][week 1] to see what I've done.
+  click [week 1](week-1) to see what I've done.
 </details>  
