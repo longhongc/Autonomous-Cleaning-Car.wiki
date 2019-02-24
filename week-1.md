@@ -18,8 +18,13 @@
      Plug in the USB and turn on the computer. Press delete(most of the computer) to enter the bios interface. Check for the booting order. The USB options should appears. Change it to the first priority, then apply the change. Linux should start installing right away.
      A  install icon should appears on the desktop. Follows the steps should be fine. The step to cut the usable memory space into different part can refer to the following set up (10~15GB for root/, swap needs two times of the space of your ram, the rest of them goes to /home). That's all  for the installation.  
 
-   * Creating a SSH key:
+    Some additional website I found really helpful:  
+    Having bi-system on PC(Chinese) <https://www.youtube.com/watch?v=rjpBTT6AmeU>
+    Partition Problem(English) <https://ubuntuforums.org/showthread.php?t=1688349>
+    
 2. **GitLab**  
+   * Creating a SSH key:
    * Feature of GitLab:
    * Markdown:
+     <https://www.markdowntutorial.com/>
   
