@@ -9,7 +9,7 @@
 3. **Introduction**
 
    _ACC_ is a kind of car that combines the idea of domestic cleaning robot and the Autonomous Guided Cart(**AGV**).  
-   Normally, ACC navigates and cleans the environment like a normal domestic robot.   
+   Normally, _ACC_ navigates and cleans the environment like a normal domestic robot.   
 However, it has the ability to interact with human and collect trash that are currently created by human by receiving command, just like a waiter in restaurant.    
    
 4. **Purpose**  
