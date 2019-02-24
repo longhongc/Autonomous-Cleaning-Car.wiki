@@ -6,7 +6,7 @@
    The spec of the computer is CPU 1GHz, Ram 4GB and a 300GB Hard drive.   
 
    ---
-   **Steps:**  
+   **Notes:**  
    * Find a suitable Linux distribution:  
      Since Linux is an open source operation system. There are many different version of it. I choose Ubuntu at the very beginning. But it has some recommended system requirement which is far stronger than my old PC. Then, I google for the best Linux for 1Ghz cpu. I got my final decision, Lubuntu, there. Lubuntu is one of the Ubuntu family but based on LXDE desktop environment. Lubuntu is the lightest deviation of Ubuntu so it is perfectly fine for older hardware.
    * Install Linux:  
