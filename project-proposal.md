@@ -1,10 +1,26 @@
 1. **Title**
+
+   Autonomous Cleaning Car, _ACC_ for short.
 2. **Abstract**
+
+   This is a project for the course Advanced Embedded Systems(EE3405).  
+   The main idea for this course is to make something that relates to the field of embedded system,  
+   and take finishing the proposed project as the ultimate goal for learning in this course.   
 3. **Introduction**
+
+   _ACC_ is a kind of car that combines the idea of domestic cleaning robot and the Autonomous Guided Cart(**AGV**).  
+   Normally, ACC navigates and cleans the environment like a normal domestic robot.   
+However, it has the ability to interact with human and collect trash that are currently created by human by receiving command, just like a waiter in restaurant.    
+   
 4. **Purpose**  
-   Brief backgrounds of your project.  
-   Design specification
-5. **The function of your design (what are the inputs and outputs?)**.
+
+   I chose this topic because I always want a domestic robot capable of receiving instructions.  
+   In other words, I want a robot pet which is defiantly way better than a normal pet cause it won't have the problem to excrete.  
+   Another reason is that my mom also wants a robot to clean her floor. 
+   Therefore, I decided to combine the idea.   
+The robot will do some chores when I don't need it. On the other hands, it will react to my commands.That's the birth of _ACC_. 
+5.  **Design specification**  
+   The function of your design (what are the inputs and outputs?).
 6. **Performance specifications: capacity, speed, or related quantities (how good will be your design?)**.
 7. **Implementation details**  
    This part can be filled in subsequent design refinement.  
