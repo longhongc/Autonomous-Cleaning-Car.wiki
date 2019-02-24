@@ -1,5 +1,5 @@
 I'm a student from Power Mechanical Engineering Department. My interest is in the domain of control system and embedded system.  
-The latter interest is the reason I'm involved in the course, Advanced Embedded Systems.
+The latter interest is the reason I'm involved in the course - Advanced Embedded Systems.
  
 I was quite shock by the low attendance rate, the first day I went to the class. But this is also a good news to me, it means that resources will be very sufficient. I don't like big class anyway. Professor told us this is a project-based course which indicates that the whole semester will be making a project. The teaching method is also quite interesting. We will have to learn most of the skill by ourselves,  and what we learn has to have directly relation to the final project. I personally consider this a very good way of learning. You learn what you need, no excessive time has to be wasted. 
 
