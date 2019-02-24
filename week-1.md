@@ -19,11 +19,19 @@
      A  install icon should appears on the desktop. Follows the steps should be fine. The step to cut the usable memory space into different part can refer to the following set up (10~15GB for root/, swap needs two times of the space of your ram, the rest of them goes to /home). That's all  for the installation.  
 
     Some additional website I found really helpful:  
-    Having bi-system on PC(Chinese) <https://www.youtube.com/watch?v=rjpBTT6AmeU>
+    Having bi-system on PC(Chinese) <https://www.youtube.com/watch?v=rjpBTT6AmeU>  
     Partition Problem(English) <https://ubuntuforums.org/showthread.php?t=1688349>
     
 2. **GitLab**  
-   * Creating a SSH key:
+   * Creating a SSH key:  
+     SSH is a internet protocol for security. One of the popular usage is for the remote accessing system.   
+     create a SSH key:
+     <p class="first"><code class="cmd-host">$ ssh-keygen -t rsa -b 4096 -C &quot;your_email&#64;example.com&quot;</code></p>
+    
+     I got stuck immediately after I create the SSH key. How can I copy this stuff on to my GitLab?
+     Here is the solution I found   
+     <p class="first"><code class="cmd-host">$ cat ~/.ssh/id_rsa.pub</code></p> 
+
    * Feature of GitLab:
    * Markdown:
      <https://www.markdowntutorial.com/>
