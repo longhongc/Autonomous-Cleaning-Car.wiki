@@ -1,3 +1,8 @@
+<details>
+  <summary>Preface</summary>
+
+  ## Preface
+ 
 I'm a student from Power Mechanical Engineering Department. My interest is in the domain of control system and embedded system.  
 The latter interest is the reason I'm involved in the course - Advanced Embedded Systems.
  
@@ -7,5 +12,10 @@ This is my first time participate in a project that start from the very beginnin
   
 Therefore, I decided to write a blog to record the interesting developing process of this project. This is also my first time blogging, the flow of the article might not be so fluent. Why is this blog written in English?  Because I also wants to take this opportunity to improve my English writing skills.
 
+</details>
+<details>
+  <summary>week 1</summary>
  
-* [**week 1**]  
+  ## Start From Scratch
+  click [here][week 1] to see what I've done.
+</details>  
