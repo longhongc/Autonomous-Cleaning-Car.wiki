@@ -20,6 +20,6 @@
 
    * Creating a SSH key:
 2. **GitLab**  
-   *Feature of GitLab:
-   *Markdown:
+   * Feature of GitLab:
+   * Markdown:
   
