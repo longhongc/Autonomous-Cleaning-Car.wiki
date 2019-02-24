@@ -1,6 +1,6 @@
 This is a work log that recorded in the unit of week.  
 The _ACC_ project is expected to be done in four month, 16 weeks. 
-* week 1
+* [week 1](week-1)
 
   Establish the big picture of the project.  
   Learn the basic of Linux and GitLab. 
