@@ -1,0 +1,21 @@
+This is a work log that recorded in the unit of week.  
+The _ACC_ project is expected to be done in four month, 16 weeks. 
+* week 1
+
+  Establish the big picture of the project.  
+  Learn the basic of Linux and GitLab. 
+* week 2
+* week 3
+* week 4
+* week 5
+* week 6
+* week 7
+* week 8
+* week 9
+* week 10
+* week 11
+* week 12
+* week 13
+* week 14
+* week 15
+* week 16
