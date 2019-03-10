@@ -21,6 +21,7 @@ However, it has the ability to interact with human and collect trash that are cu
    Therefore, I decided to combine the idea.   
 The robot will do some chores when I don't need it. On the other hands, it will react to my commands.  
 That's the birth of _ACC_.   
+
 5.  **Design specification** 
 
     * Function  
