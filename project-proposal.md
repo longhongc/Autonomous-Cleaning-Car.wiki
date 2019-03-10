@@ -22,7 +22,13 @@ However, it has the ability to interact with human and collect trash that are cu
 The robot will do some chores when I don't need it. On the other hands, it will react to my commands.  
 That's the birth of _ACC_.   
 5.  **Design specification**  
-   The function of your design (what are the inputs and outputs?).
+
+    *Function  
+    There are mainly two modes:  
+    1. cleaning bot mode:  
+       The robot will navigate a small domestic environment , and clean it.  
+    2. pet mode:  
+       The robot will follow commends. For example: play fetch.         
 6. **Performance specifications: capacity, speed, or related quantities (how good will be your design?)**.
 7. **Implementation details**  
    This part can be filled in subsequent design refinement.  
