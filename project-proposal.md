@@ -23,7 +23,7 @@ The robot will do some chores when I don't need it. On the other hands, it will 
 That's the birth of _ACC_.   
 5.  **Design specification**  
 
-    *Function  
+    * Function  
     There are mainly two modes:  
     1. cleaning bot mode:  
        The robot will navigate a small domestic environment , and clean it.  
