@@ -20,7 +20,7 @@ However, it has the ability to interact with human and collect trash that are cu
    Another reason is that my mom also wants a robot to clean her floor. 
    Therefore, I decided to combine the idea.   
 The robot will do some chores when I don't need it. On the other hands, it will react to my commands.  
-That's the birth of _ACC_. 
+That's the birth of _ACC_.   
 5.  **Design specification**  
    The function of your design (what are the inputs and outputs?).
 6. **Performance specifications: capacity, speed, or related quantities (how good will be your design?)**.
