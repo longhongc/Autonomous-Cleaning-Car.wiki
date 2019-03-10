@@ -6,7 +6,7 @@ The _ACC_ project is expected to be done in four month, 16 weeks.
   Learn the basic of Linux and GitLab. 
 * week 2
 
-  Learn Linux commend and feature. 
+  Learn Linux commend and feature.  
   Get familiar with Udoo Neo and its environment.
 * week 3
 * week 4
