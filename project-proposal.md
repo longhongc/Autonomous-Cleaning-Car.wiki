@@ -12,6 +12,7 @@
    Normally, _ACC_ navigates and cleans the environment like a normal domestic robot.   
 However, it has the ability to interact with human and collect trash that are currently created by human by receiving command, just like a waiter in restaurant.    
    
+![image](uploads/06c5fbb781e3a5631777932e2c96bb29/image.png)
 4. **Purpose**  
 
    I chose this topic because I always want a domestic robot capable of receiving instructions.  
