@@ -72,3 +72,13 @@
      ![image](uploads/1d8b2f73a65947116e0a6a551b719d03/image.png)
 
 4. **SLAM**
+
+   * Introduction
+
+     SLAM stands for Simultaneous localization and mapping. This is a hard work since it appears to be a chicken-egg problem. Precise localization requires a detailed map, vice versa. However, there is still many different algorithm known for solving it, at least approximately. Popular method includes particle filter、extended Kalman filter and graphSLAM.
+   
+   ![image](uploads/6213ce71b028143086664691ff3dcd46/image.png)  
+   * Algorithm
+
+     * mapping
+     * sensing
