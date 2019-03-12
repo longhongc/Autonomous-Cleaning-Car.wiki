@@ -81,4 +81,57 @@
    * Algorithm
 
      * mapping
-     * sensing
+       
+       * Topological Map
+       * Grid Map
+
+     * sensing  
+         
+       * Vision:  
+         * monochrome camera  
+         * stereo camera  
+         * RGBD camera  
+       * Distance(Environment):  
+         * ultrasonic sensor  
+         * lidar  
+         * RGBD camera
+       * Distance(Robot):  
+         * Odometry sensors  
+         * IMU  
+
+
+   * SLAM for This Project  
+
+       I'm not capable to evaluate a SLAM algorithm on my own, so I might just use the opensource resources online. There are so many different SLAM solution implemented online. The following is some of them .
+       The solution I'm looking for is for indoor 2D SLAM. Some of them are already implemented into ROS. The advantage of ROS is that there are many auxiliary package to use, like gazebo, RVIZ, frontier exploration and turtlebot.     
+
+      * Hector SLAM  
+
+        ROS: http://wiki.ros.org/hector_mapping  
+        Sensor: laser range data
+        extended Kalman filter  
+
+      * Gmapping  
+
+        ROS: http://wiki.ros.org/gmapping  
+        Sensor: odometry data、laser range data
+        particle filter  
+
+      * Cartographer
+
+        ROS: http://wiki.ros.org/cartographer  
+        Sensor: odometry data、laser range data(IMU)  
+
+      * Karto SLAM  
+
+        ROS: http://wiki.ros.org/slam_karto  
+        Sensor:  odometry data、laser range data
+        graphSLAM 
+
+      * ICP-based SLAM
+    
+        ROS: http://wiki.ros.org/mrpt_icp_slam_2d  
+             http://wiki.ros.org/ohm_tsd_slam  
+        Sensor: laser range data、odometry data(optional)  
+
+      * OpenRatSLAM
