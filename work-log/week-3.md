@@ -107,14 +107,14 @@
 
       * Hector SLAM  
 
-        ROS: http://wiki.ros.org/hector_mapping  
+        ROS: http://wiki.ros.org/hector_mapping    
         Sensor: laser range data
         extended Kalman filter  
 
       * Gmapping  
 
         ROS: http://wiki.ros.org/gmapping  
-        Sensor: odometry data、laser range data
+        Sensor: odometry data、laser range data  
         particle filter  
 
       * Cartographer
@@ -125,7 +125,7 @@
       * Karto SLAM  
 
         ROS: http://wiki.ros.org/slam_karto  
-        Sensor:  odometry data、laser range data
+        Sensor:  odometry data、laser range data  
         graphSLAM 
 
       * ICP-based SLAM
@@ -134,4 +134,13 @@
              http://wiki.ros.org/ohm_tsd_slam  
         Sensor: laser range data、odometry data(optional)  
 
-      * OpenRatSLAM
+      
+     **SLAM compare:**
+
+      * 2D SLAM:  
+         
+        https://www.researchgate.net/publication/258031685_An_Evaluation_of_2D_SLAM_Techniques_Available_in_Robot_Operating_System  
+
+      * Visual SLAM:  
+
+        https://www.fruct.org/publications/ainl-fruct/files/Hul.pdf  
