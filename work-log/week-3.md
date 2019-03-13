@@ -108,7 +108,7 @@
       * Hector SLAM  
 
         ROS: http://wiki.ros.org/hector_mapping    
-        Sensor: laser range data
+        Sensor: laser range data  
         extended Kalman filter  
 
       * Gmapping  
