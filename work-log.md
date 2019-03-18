@@ -8,7 +8,7 @@ The _ACC_ project is expected to be done in four month, 16 weeks.
 
   Learn Linux commend and feature.  
   Get familiar with Udoo Neo and its environment.
-* week 3
+* [week 3](work-log/week-3)
 
   Review some hardware communication protocol.  
   Linux Development tools  
