@@ -17,7 +17,7 @@ The _ACC_ project is expected to be done in four month, 16 weeks.
 * week 4  
 
   Ros tutorial
-* week 5  
+* [week 5](work-log/week-5)  
 
   Gmapping  
 * week 6
