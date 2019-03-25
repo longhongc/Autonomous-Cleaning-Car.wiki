@@ -14,7 +14,9 @@ The _ACC_ project is expected to be done in four month, 16 weeks.
   Linux Development tools  
   ROS  
   SLAM
-* week 4
+* week 4  
+
+  Ros tutorial
 * week 5  
 
   Gmapping  
