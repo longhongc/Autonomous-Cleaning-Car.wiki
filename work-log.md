@@ -15,7 +15,9 @@ The _ACC_ project is expected to be done in four month, 16 weeks.
   ROS  
   SLAM
 * week 4
-* week 5
+* week 5  
+
+  Gmapping  
 * week 6
 * week 7
 * week 8
