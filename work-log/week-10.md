@@ -17,7 +17,7 @@ If the Custom device trees has been used before, then choose the dtb file in /bo
 /boot/uEnv.txt
 ![image](uploads/612d015d70d80993aae7c235431f0657/image.png)  
 
-The dtb file the system is using determine by the advanced setting of your udoo neo. I have a udoo-neo full version, and i turn of the m4 and choose hdmi as default video output. Therefore, the current dtb file is imx6sx-udoo-neo-full-hdmi.dtb. 
+The dtb file of the system is determine by the advanced setting of your udoo neo. I have a udoo-neo full version, and i turn of the m4 and choose hdmi as default video output. Therefore, the current dtb file is imx6sx-udoo-neo-full-hdmi.dtb. 
 
 2. Change the PWM status in the dtb file. 
 
