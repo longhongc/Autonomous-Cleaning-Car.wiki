@@ -76,7 +76,7 @@ Take pin34(PWM1) and pin35(PWM2) for example:
 #define MX6SX_PAD_USB_H_STROBE__WDOG3_WDOG_RST_B_DEB                0x02A8 0x05F0 0x0000 0x4 0x0  
 #define MX6SX_PAD_USB_H_STROBE__GPIO7_IO_11                         0x02A8 0x05F0 0x0000 0x5 0x0    
 
-Find the binary representation that is not pwm function but appears in the group hoggrp-2 of the previous dts file.  
+Find the binary representation that is not pwm function but appears in the group hoggrp-2 in the previous dts file from step2.  
 Delete it.   
 I already delete  0x02A8 0x05F0 0x0000 0x5 0x0(MX6SX_PAD_USB_H_STROBE__GPIO7_IO_11) in order to enable PWM1.   
 ![image](uploads/ac68f7758c9831b01fcfc8934c3914b5/image.png)  
