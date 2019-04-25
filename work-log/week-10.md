@@ -41,14 +41,15 @@ pwm  0022b0000
 
 After doing this part, the /sys/class/pwm/ should appears something like the following picture.   
 ![image](uploads/ce661034636e069d3d6ea9ebece9c84f/image.png)  
-The below command is for testing.
-$ fdtdump imx6sx-udoo-neo-full-hdmi.dtb > /tmp/test.txt
+The below command is for testing.  
+$ fdtdump imx6sx-udoo-neo-full-hdmi.dtb > /tmp/test.txt  
 The dtb file can be test by reading the test.txt   
 
 **Control the pinmuxing to PWM(step 3)**   
 3. Read the pinmuxing imformation  
 The setting can be found in /sys/kernel/debug/pinctrl/20e0000.iomuxc  
-The pwm setting should looks like the following picture, if the pinmuxing is pointing to pwm function. If the function after the pwm pin isn't the pwm fuction, it means that the pinmuxing is pointing somewhere else like group hoggrp-2.  
+If the pinmuxing is pointing to pwm function, the pwm setting should looks like the following picture.   
+If the function after the pwm pin isn't the pwm fuction, it means that the pinmuxing is pointing somewhere else such as group hoggrp-2.  
 ![image](uploads/e392b7f59069a3d15b2671d106f047ae/image.png)  
 
 The goal now is to cancel the pin function that is default in pinmuxing setting.  
