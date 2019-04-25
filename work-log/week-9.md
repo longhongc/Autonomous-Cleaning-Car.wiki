@@ -20,4 +20,5 @@ pwm  0022b0000
 /opt/dtweb/dtbkernel/arch/arm/boot/dts  
 
 dtc dtb:
-https://stackoverflow.com/questions/21670967/how-to-compile-dts-linux-device-tree-source-files-to-dtb
+https://stackoverflow.com/questions/21670967/how-to-compile-dts-linux-device-tree-source-files-to-dtb  
+dtc -I dts -O dtb -o imx6sx-udoo-neo-full-hdmi.dtb imx6sx-udoo-neo-full-hdmi.dts
