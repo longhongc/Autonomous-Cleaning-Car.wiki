@@ -63,7 +63,7 @@ Read the actual binary presentation of a pin function from
 The binary presentation is in the imx6sx-pinfunc.h in my case. 
 
 Take pin34(PWM1) and pin35(PWM2) for example:   
-#define MX6SX_PAD_USB_H_DATA__USB_H_DATA                            0x02A4 0x05EC 0x0000 0x0 0x0  
+#define MX6SX_PAD_USB_H_DATA__USB_H_DATA  0x02A4 0x05EC 0x0000 0x0 0x0  
 #define MX6SX_PAD_USB_H_DATA__PWM2_OUT                              0x02A4 0x05EC 0x0000 0x1 0x0  
 #define MX6SX_PAD_USB_H_DATA__ANATOP_24M_OUT                        0x02A4 0x05EC 0x0000 0x2 0x0  
 #define MX6SX_PAD_USB_H_DATA__I2C4_SDA                              0x02A4 0x05EC 0x07C4 0x3 0x1  
