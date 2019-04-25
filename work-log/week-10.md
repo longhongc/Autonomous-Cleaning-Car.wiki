@@ -53,7 +53,7 @@ If the function after the pwm pin isn't the pwm fuction, it means that the pinmu
 ![image](uploads/e392b7f59069a3d15b2671d106f047ae/image.png)  
 
 The goal now is to cancel the pin function that is default in pinmuxing setting.  
-From reading /opt/dtweb/dtbkernel/arch/arm/boot/dts/imx6sx-udoo-neo-externalpins.dtsi , we can know that the two working pwm gets comment under the function hoggrp-2 which is the default function of these pins.
+From reading /opt/dtweb/dtbkernel/arch/arm/boot/dts/imx6sx-udoo-neo-externalpins.dtsi , we can know that the two working pwm got comment out under the function hoggrp-2, which is the default function of these pins.
 ![image](uploads/29b0b8aae4e29019223012aac0541932/image.png)  
 
 
