@@ -25,7 +25,7 @@ dtc -I dts -O dtb -o imx6sx-udoo-neo-full-hdmi.dtb imx6sx-udoo-neo-full-hdmi.dts
 
 
 
-Problem(0001 pwm permission):
+Problem(0001 pwm permission):  
   There is only 2 PWM available, pwm2 and pwm5.  
   I can obtain the ability to access all the command as the following picture by enabling the other pwm in the dts file.  
   The dtb file is in /boot/dts-overlay.  
